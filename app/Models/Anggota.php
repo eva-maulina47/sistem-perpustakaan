@@ -10,5 +10,5 @@ class Anggota extends Model
     use HasFactory;
 
     protected $table = 'anggota';
-    protected $fillable = ['nama', 'email', 'telp', 'alamat'];
+    protected $fillable = ['nama', 'email', 'no_telp', 'alamat'];
 }
